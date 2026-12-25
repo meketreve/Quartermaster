@@ -1,0 +1,19 @@
+{
+  "name": "quartermaster-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "svelte-check --tsconfig ./tsconfig.json --threshold error",
+    "build": "vite build",
+    "test": "tsc -p tests && node --test \"build/tests/*.test.js\""
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@types/node": "^22.20.8",
+    "svelte": "^5.61.1",
+    "svelte-check": "^4.8.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4"
+  }
+}

@@ -1,0 +1,52 @@
+/* Colours by what they mean. Pages use these names, never a colour of their own. */
+:root {
+  color-scheme:dark;
+  --canvas:#0b0f14;
+  --panel:#121821;
+  --hover:#1a2330;
+  --active:#152a30;
+  --rule:#28323f;
+  --ink:#e3e9f0;
+  --muted:#9aa8b8;
+  --signal:#4fd6be;
+  --warning:#ffb454;
+  --blue:#7cc4ff;
+  --inset:20px;
+  font:13px/1.5 system-ui, "Segoe UI", sans-serif;
+  font-variant-numeric:tabular-nums;
+  background:var(--canvas);
+  color:var(--ink);
+}
+*, ::before, ::after { box-sizing:border-box }
+body, h1, h2, h3 { margin:0 }
+body { overflow:hidden }
+:focus-visible { outline:2px solid var(--signal); outline-offset:2px }
+
+button {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  min-height:36px; padding:6px 12px;
+  font:inherit; color:var(--ink); cursor:pointer;
+  background:var(--hover); border:1px solid var(--rule); border-radius:6px;
+}
+button:hover { border-color:var(--muted) }
+button:disabled { opacity:.5; cursor:default }
+button svg { flex:none }
+input, select, textarea { font:inherit; color:var(--ink); accent-color:var(--signal) }
+::placeholder { color:var(--muted); opacity:1 }
+summary { cursor:pointer }
+
+.scroll { min-height:0; overflow:auto; overscroll-behavior:contain; scrollbar-color:var(--rule) transparent }
+.warning { color:var(--warning) }
+.toggle { display:flex; align-items:center; gap:10px; min-height:40px }
+
+/* A checkbox drawn as a switch. */
+[role=switch] {
+  appearance:none; flex:none; width:38px; height:22px; margin:0; padding:3px;
+  border:1px solid var(--muted); border-radius:11px; background:var(--canvas); cursor:pointer;
+}
+[role=switch]::before { content:''; display:block; width:14px; height:14px; border-radius:7px; background:var(--muted) }
+[role=switch]:checked { border-color:var(--signal); background:var(--active) }
+[role=switch]:checked::before { background:var(--signal); transform:translateX(16px) }
+[role=switch]:disabled { opacity:.5; cursor:default }
+
+@media (max-width:600px) { :root { --inset:14px } }

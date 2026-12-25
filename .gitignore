@@ -1,0 +1,16 @@
+# Personal data and credentials
+.env*
+*.log
+*.jsonl
+private/
+
+# Build products and dependencies
+*.egg-info/
+build/
+dist/
+node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+/src/quartermaster/static/
