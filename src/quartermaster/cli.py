@@ -58,8 +58,8 @@ def parser() -> argparse.ArgumentParser:
     commands.add_parser("pair", help="ask for access in the game")
     commands.add_parser("doctor", help="check the game and the saved access")
     bring = commands.add_parser(
-        "import-quartermaster",
-        help="copy lists, notes and settings from Quartermaster, everything switched off",
+        "import-shipmind",
+        help="copy lists, notes and settings from Shipmind, everything switched off",
     )
     bring.add_argument("--replace", action="store_true", help="overwrite what is here")
     window = commands.add_parser("overlay", help="open the panel over the game")
@@ -96,7 +96,7 @@ def run(args: argparse.Namespace) -> Row | None:
             return asyncio.run(pair(*game()))
         case "doctor":
             return asyncio.run(doctor(*game()))
-        case "import-quartermaster":
+        case "import-shipmind":
             return transfer.bring(host.profile(), replace=args.replace)
         case "overlay":
             home = host.profile() / "overlay-profile"
