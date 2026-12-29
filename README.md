@@ -15,6 +15,13 @@ of our own.
 
 ## Use
 
+Download `Quartermaster.exe` from the
+[latest release](https://github.com/meketreve/Quartermaster/releases/latest) and open it
+with the game running. It needs nothing else. It is not signed, so Windows may warn
+about it.
+
+### From the code
+
 Needs [uv](https://docs.astral.sh/uv/) and Node.
 
 ```powershell
@@ -25,6 +32,9 @@ quartermaster pair      # then approve it in the game
 quartermaster start     # the panel is at http://127.0.0.1:8751/
 quartermaster overlay
 ```
+
+Or, after the two `npm` commands, run `uv sync` once, then double click
+`Quartermaster.bat`. It pairs, starts and opens the panel, and offers the overlay.
 
 `quartermaster doctor` says what is missing. `quartermaster import-shipmind` copies
 lists, notes and settings from Shipmind's add-ons, with the switches off. The two
@@ -45,3 +55,7 @@ npm.cmd --prefix web test
 
 `npm.cmd --prefix web run dev` shows pages as you edit them, with data from the
 running host. See [design](docs/design.md) and [what we know about the game](docs/game.md).
+
+## Licence
+
+[MIT](LICENSE). A fan project, not affiliated with CCP Games.

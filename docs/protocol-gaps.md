@@ -135,7 +135,7 @@ irreversíveis (autodestruição, assinatura de transações, apagar ou alijar).
 
 ## Do EF-Map, ainda não aqui
 
-Detalhes em [ef-map.md](ef-map.md). Faltam: viajar até um sistema pelo atlas,
+Faltam: viajar até um sistema pelo atlas,
 rotas ponto a ponto, notas e favoritos por sistema, auto-mine com dois lasers e
 reposição de lente e coolant, leitura dos logs do jogo, mapa 3D comunitário,
 planejador de catapultas, killboard, fitting e mercado.

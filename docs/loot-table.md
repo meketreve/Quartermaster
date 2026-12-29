@@ -14,6 +14,8 @@ chance de vir.
 | Container | 3 | D-Fuel (123 a 145 kg), Coolant Gel (487 a 915 kg), Brine (10 a 11 kg), Debris (2 a 10), Structural Plate (92 a 126), Structural Brace (1), Recycled M-Lens (1), Cargo Blister (1), Cutting Laser (1), Crude Matter Extractor (1) |
 | Insulated Tank | 1 | Brine (33 kg) |
 | Utility Container | 1 | Nickel-iron (2.111 kg), Silica (143 kg) |
+| Reinforced Transport Container | 2 | Feral Data (4), Feral Echo (4), Contaminated Neuron (1 a 3), Fossilized Exotronics (4 a 5), Propellant Grain (530 a 588), D-Fuel (112 a 138 kg), Catalytic Dust (1), Mummified Corpse (1) |
+| Luthier Wreck (Spilled Cargo) | 2 | Thruster Chamber (4 a 5), Structural Plate (286 a 463), Signal Wiring (47), Control Frame (7) |
 | Inoculation Supply Locker | 0 | nada lido; a descrição do jogo diz que guarda doses de Psyche Inoculation |
 | Damaged Drifting Cache | 0 | nada lido |
 | Miner Wrecks | 0 | nada lido |
@@ -38,6 +40,10 @@ só conta como nova amostra depois de ter aparecido com `emptied: true`.
 | 2026-12-23 | Insulated Tank | 9223372036825656718 | Brine 33 kg |
 | 2026-12-23 | C-Container | 9223372036829578570 | C-Salt 37 kg (reabastecido) |
 | 2026-12-23 | Container | 9223372036836150139 | Cutting Laser 1; D-Fuel 123 kg; Coolant Gel 487 kg; Crude Matter Extractor 1; Brine 11 kg; Debris 2; Structural Plate 92; Structural Brace 1 (reabastecido) |
+| 2026-12-26 | Luthier Wreck (Spilled Cargo) | 9223372036827966610 | Thruster Chamber 4; Structural Plate 463 |
+| 2026-12-26 | Luthier Wreck (Spilled Cargo) | 9223372036847200152 | Signal Wiring 47; Thruster Chamber 5; Structural Plate 286; Control Frame 7 |
+| 2026-12-26 | Reinforced Transport Container | 9223372036825946501 | Feral Data 4; Feral Echo 4; Contaminated Neuron 1; Fossilized Exotronics 5; Propellant Grain 530; D-Fuel 138 kg; Catalytic Dust 1 |
+| 2026-12-26 | Reinforced Transport Container | 9223372036849072826 | Contaminated Neuron 3; Fossilized Exotronics 4; Mummified Corpse 1; D-Fuel 112 kg; Propellant Grain 588 |
 
 ## Como acrescentar
 

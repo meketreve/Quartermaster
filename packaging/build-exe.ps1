@@ -15,7 +15,7 @@ $imports = $hidden | ForEach-Object { '--hidden-import', $_ }
 uv run --locked --group build pyinstaller --noconfirm --clean --onefile --console `
     --name Quartermaster --distpath $Out --workpath build/exe --specpath build/exe `
     --add-data "$PWD\src\quartermaster\static;quartermaster/static" `
-    --copy-metadata quartermaster $imports packaging/exe.py
+    --recursive-copy-metadata quartermaster $imports packaging/exe.py
 if ($LASTEXITCODE) { throw 'PyInstaller failed' }
 
 Get-Item "$Out\Quartermaster.exe"
